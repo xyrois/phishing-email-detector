@@ -1,25 +1,81 @@
+############################
 # Python
+############################
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
+*.so
+*.egg-info/
+dist/
+build/
 
-# Virtual environment
+############################
+# Virtual Environments
+############################
 venv/
+.env/
+.envrc/
+.venv/
 
-# Data files
-data/raw/
-data/processed/
-
-# Model artifacts
-models/
-
-# Jupyter
+############################
+# Jupyter / Notebooks
+############################
 .ipynb_checkpoints/
+*.ipynb
 
-# OS
+############################
+# Data & Datasets (VERY IMPORTANT)
+############################
+data/
+*.csv
+*.tsv
+*.json
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+############################
+# Models & ML Artifacts
+############################
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+############################
+# Logs & Caches
+############################
+*.log
+.cache/
+tmp/
+.temp/
+
+############################
+# Streamlit
+############################
+.streamlit/
+.streamlit/secrets.toml
+
+############################
+# OS / Editor Noise
+############################
 .DS_Store
 Thumbs.db
+.idea/
+.vscode/
+*.swp
 
-# Streamlit cache
-.streamlit/
+############################
+# Security / Secrets
+############################
+*.key
+*.pem
+*.crt
+*.env
+secrets.*
+credentials.*
